@@ -34,6 +34,7 @@ My focus is on solving real-world problems through software, particularly in mar
 
 ### Backend
 - Node.js
+- Express.js
 - REST APIs
 - Python
 
@@ -48,14 +49,23 @@ My focus is on solving real-world problems through software, particularly in mar
 - GitHub
 - GitHub Actions
 - CI/CD
-- VS Code
+- Linux
+- Nginx
 
 ### Data & AI
-- Python
+- SQL
+- Data Analytics
 - Machine Learning
 - NLP
-- Data Annotation Pipelines
 - Computer Vision
+- Data Anotation
+- Quality Assurance Pipelines
+
+### Health Technology
+- Electronic Medical Records (EMR)
+- NigeriaMRS
+- Health Informatics
+- Data Quality Management
 
 ---
 
